@@ -1,4 +1,4 @@
-
+// https://kurs.oi.edu.pl/B-proste-algorytmy/B6-sortowanie/
 //Algorytmy sortujące
 //https://eduinf.waw.pl/inf/alg/003_sort/0001.php
 
